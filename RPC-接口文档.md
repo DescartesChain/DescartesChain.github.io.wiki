@@ -4,6 +4,27 @@
 ```bash
 ./dcarjs
 ```
+**更改数据存储目录**  
+```bash
+dcarjs --datadir  // 不指定，默认存储在 home/.dcarchain/
+```
+**同步模式**
+```bash 
+dcarjs --syncmode {"fast", "full"}
+fast 快速同步数据
+full 全同步数据
+```
+**存档模式**
+```bash
+dcarjs --gcmode {"full", "archive"} //默认：full
+full 默认值
+archive 保存所有交易历史数据
+```
+**标识主机**
+```bash
+ dcarjs --identity  
+``` 
+其它参数无需指定，以上所有参数都是可选。
 
 ## 关于 JSON RPC API
 

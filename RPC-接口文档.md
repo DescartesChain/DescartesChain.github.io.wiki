@@ -13,6 +13,7 @@ dcarjs --datadir  // 不指定，默认存储在 home/.dcarchain/
 dcarjs --syncmode {"fast", "full"}
 fast 快速同步数据
 full 全同步数据
+light 轻节点
 ```
 **存档模式**
 ```bash

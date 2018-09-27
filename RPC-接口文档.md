@@ -101,6 +101,7 @@ dcarjs --rpc --rpccorsdomain "http://localhost:4242"
 ## JSON-RPC 方法
 
 * [personal_newAccount](#personal_newAccount)
+* [personal_unlockAccount](#personal_unlockAccount)
 * [dcar_accounts](#dcar_accounts)
 * [dcar_blockNumber](#dcar_blocknumber)
 * [dcar_getBalance](#dcar_getbalance)
@@ -147,8 +148,25 @@ curl -X POST -H "Content-Type: application/json"  --data
 
 
 ***
+#### personal_unlockAccount
+解锁用户账户
+##### 参数
+`address`，输入一个20字节的账户地址  
+`password`, 在这里输入对应账户地址的私钥文件的密码  
+`time`, 输入一个整数，账户解锁时间周期，单位是秒
 
-
+#### 示例
+```js
+// 请求
+curl -X POST -H "Content-Type: application/json"   --data '{"jsonrpc":"2.0","method":"personal_unlockAccount","params":["dc6c432c3801df594ce3991721db92cf81664a9c69", "test1234", 300],"id":1}' localhost:4242
+// 返回
+{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": true
+}
+```
+***
 #### dcar_accounts
 
 输出当前客户端拥有的地址列表

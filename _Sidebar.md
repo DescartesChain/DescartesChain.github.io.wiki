@@ -1,3 +1,6 @@
 - [home](home)
 - [API Docs](https://github.com/DescartesChain/DescartesChain.github.io/wiki/RPC-%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3)
 - [FAQ](FAQs.md)
+- [Announcement](Announcement.md)
+- [Protocol](Protocol.md)
+- [Laws](Law.md)
